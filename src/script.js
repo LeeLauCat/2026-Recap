@@ -151,10 +151,10 @@ document.getElementById("share").addEventListener("click", async () => {
       await navigator.share({
         title: "My 2026 Year in Review",
         text: "Check out my memories!",
-        url: location.href
+        url: 'https://2026rewind.netlify.app/'
       });
     } else {
-      await navigator.clipboard.writeText(location.href);
+      await navigator.clipboard.writeText('https://2026rewind.netlify.app/');
       alert("Link copied!");
     }
   } catch (error) {
