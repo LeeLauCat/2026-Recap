@@ -1,0 +1,150 @@
+# ✨ My 2026 Year in Review
+
+A beautiful, interactive and mobile-responsive Year in Review website inspired by Spotify Wrapped.
+
+Celebrate your year with memorable photos, personal achievements, adventures, milestones and special moments — all presented in an animated slideshow.
+
+## 🌟 Features
+
+- Responsive design for mobile, tablet and desktop.
+- Animated slides and smooth transitions.
+- Personalized yearly highlights and statistics.
+- Hero images and multi-photo galleries.
+- Interactive next and previous navigation.
+- Slide progress indicators.
+- Keyboard navigation.
+- Native social sharing with clipboard fallback.
+- Customizable colors, text and photos.
+- Reduced-motion accessibility support.
+
+
+## 📸 Adding Your Own Pictures
+The photos are stored in the `images/` folder.
+### Step 1: Replace a single picture
+Open `index.html` and locate the `slides` array in the JavaScript section.
+Find an image property:
+```javascript
+image: "images/photo.jpeg"
+```
+Replace it with your own image path:
+```javascript
+image: "images/birthday.jpg"
+```
+### Step 2: Add multiple pictures
+For a photo gallery, use the `images` property:
+```javascript
+images: [
+  "images/birthday.jpg",
+  "images/vacation.jpg",
+  "images/friends.jpg"
+]
+```
+
+The website automatically displays these images in a responsive photo gallery.
+**Supported formats:** JPG, JPEG, PNG and WebP.
+
+## ✏️ Customizing Your Year in Review
+
+All slide content can be edited inside the `slides` array in `index.html`.
+
+Each slide supports:
+
+| Property | Purpose |
+|---|---|
+| `emoji` | Slide illustration |
+| `eyebrow` | Small section heading |
+| `title` | Main slide heading |
+| `description` | Supporting text |
+| `stat` | Optional highlight statistic |
+| `image` | Single photo |
+| `images` | Multiple gallery photos |
+
+### Example
+
+```javascript
+{
+  emoji: "🎓",
+  eyebrow: "Biggest achievement",
+  title: "I graduated!",
+  stat: "2026",
+  description: "A milestone I will never forget.",
+  image: "images/graduation.jpg"
+}
+```
+
+You can add, remove or rearrange slides by editing the array.
+
+## 🎨 Customizing Colors
+Open the CSS section in `index.html`.
+Update the CSS variables:
+```css
+:root {
+  --bg: #100d20;
+  --pink: #ff75b8;
+  --purple: #9b75ff;
+  --white: #ffffff;
+  --muted: #b8b1ca;
+}
+```
+
+Change these values to create your own color theme.
+
+## 📱 Responsive Design
+
+The website automatically adjusts to different screen sizes.
+
+- Desktop: centered recap card.
+- Tablet: flexible content layout.
+- Mobile: compact layout with responsive images and navigation.
+
+## 🔗 Sharing Your Website
+
+To share your Year in Review with friends and family, publish it online.
+
+Recommended hosting platforms:
+
+- **GitHub Pages:** https://pages.github.com/
+- **Netlify:** https://www.netlify.com/
+- **Vercel:** https://vercel.com/
+
+After publishing, copy your website URL and share it.
+
+The Share button supports native device sharing where available and clipboard copying as a fallback.
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- Unsplash sample photography
+
+No external JavaScript frameworks or dependencies are required.
+
+## ♿ Accessibility
+
+The project includes:
+
+- Semantic HTML structure.
+- Alternative text for images.
+- Keyboard navigation.
+- Accessible button labels.
+- Reduced-motion support.
+
+## 📌 Important Notes
+1. Keep your `images/` folder in the same project directory as `index.html`.
+2. Make sure image filenames and paths match exactly.
+3. Upload all project files, including images, when deploying.
+4. The Share button shares the published website URL, not a generated image or video.
+5. Avoid uploading private or sensitive photographs to a public repository.
+
+## 📄 License
+
+This project is available for personal use and customization.
+
+Sample photography is sourced from Unsplash. Check the applicable image licenses and terms before redistributing photographs.
+
+---
+
+**Made with ❤️ to celebrate the memories, milestones and moments that made 2026 special.**
+
+*Here's to an even better 2027! ✨*
