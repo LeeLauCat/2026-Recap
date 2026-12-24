@@ -3,7 +3,7 @@ const slides = [
   {
     emoji: "✨",
     eyebrow: "Your story",
-    title: "2026 was YOUR year.",
+    title: "2026 was a Great year.",
     description: "A year of growth, unexpected adventures and beautiful memories.",
     image: "images/cpt.jpeg"
   },
@@ -23,7 +23,7 @@ const slides = [
   {
     emoji: "🚀",
     eyebrow: "Personal growth",
-    title: "Look how far you've come.",
+    title: "Look how far you've come...",
     description: "New opportunities, big lessons and countless chances to grow.",
     image: "images/solo.jpeg"
   },
@@ -51,8 +51,8 @@ const slides = [
   {
     emoji: "🏆",
     eyebrow: "Biggest achievement",
-    title: "You actually did it!",
-    description: "You turned plans into progress and challenges into lessons.",
+    title: "I actually did it!",
+    description: "I turned plans into progress and challenges into lessons.",
     image: 
       "images/GRAD.jpeg"
     
